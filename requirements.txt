@@ -1,0 +1,10 @@
+arviz==1.2.0
+econml==0.16.0
+matplotlib==3.11.1
+numpy==2.4.6
+pandas==3.0.3
+pymc==6.2.0
+scikit-learn==1.6.1
+scipy==1.18.0
+statsmodels==0.14.6
+tqdm==4.70.0
